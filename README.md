@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/readme-header.jpg" alt="thunderbird-undo-send header" width="100%"></p>
+
 # Undo Send
 
 Wait a few seconds after Send, so you can take the message back. Undo Send holds a message after you click Send. A small window counts down. Choose **Undo send** before it reaches zero and the message stays in the compose window.
